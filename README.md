@@ -1,6 +1,6 @@
 # Logic_Box 
 
-A beginner-friendly Python project that combines basic programming concepts like input handling, conditions, loops, and calculations.
+A Python project that combines basic programming concepts like input handling, conditions, loops, and calculations.
 
 ## Features
 
@@ -16,3 +16,6 @@ A beginner-friendly Python project that combines basic programming concepts like
 
 ```bash
 python main.py
+
+## Author
+ Faisal 
